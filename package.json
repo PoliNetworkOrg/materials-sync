@@ -32,6 +32,6 @@
     "@gitbeaker/rest": "^42.1.0",
     "cron": "^4.1.0",
     "pino": "^9.6.0",
-    "simple-git": "^3.27.0"
+    "simple-git": "^3.32.3"
   }
 }
